@@ -1,0 +1,20 @@
+include:clubhouse @-cn
+include:discord @-cn
+include:freenode @-cn
+include:intercom @-cn
+include:keybase @-cn
+include:line @-cn
+include:mailcom @-cn
+include:matrix @-cn
+include:messenger @-cn
+include:nicegram @-cn
+include:protonmail @-cn
+include:signal @-cn
+include:slack @-cn
+include:teamspeak @-cn
+include:telegram @-cn
+include:temp-mail @-cn
+include:viber @-cn
+include:whatsapp @-cn
+
+botim.me

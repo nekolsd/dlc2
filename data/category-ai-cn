@@ -1,8 +1,8 @@
-include:askdiandian
-include:deepseek
-include:doubao
-include:trae # MarsCode
-include:xiaomi-ai
+include:askdiandian @-!cn
+include:deepseek @-!cn
+include:doubao @-!cn
+include:trae @-!cn # MarsCode
+include:xiaomi-ai @-!cn
 
 # LibLibAI
 liblib.art

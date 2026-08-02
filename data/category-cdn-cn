@@ -1,10 +1,9 @@
-include:baishancloud
-include:bootcdn
-include:cloudflare-cn
-include:dwion
-include:qiniu
-include:upai
-include:wangsu
+include:baishancloud @-!cn
+include:bootcdn @-!cn
+include:dwion @-!cn
+include:qiniu @-!cn
+include:upai @-!cn
+include:wangsu @-!cn
 
 # 创世云
 aocde.com
@@ -19,3 +18,7 @@ hydun.com
 # 北京知道创宇信息技术股份有限公司
 jiashule.com
 jiasule.com
+
+# Explicit geographic exceptions from paired entity lists
+include:akamai @cn
+include:cloudflare @cn

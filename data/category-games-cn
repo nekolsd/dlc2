@@ -1,18 +1,18 @@
-include:4399
-include:aligames
-include:bilibili-game
-include:bluepoch-games
-include:changyou
-include:cowlevel
-include:herogame
+include:4399 @-!cn
+include:aligames @-!cn
+include:bilibili-game @-!cn
+include:bluepoch-games @-!cn
+include:changyou @-!cn
+include:cowlevel @-!cn
+include:herogame @-!cn
 include:kurogames @-!cn
-include:mihoyo-cn
-include:seasun
-include:tencent-games
-include:tiancity
-include:vrzwk
+include:mihoyo-cn @-!cn
+include:seasun @-!cn
+include:tencent-games @-!cn
+include:tiancity @-!cn
+include:vrzwk @-!cn
 include:xd @-!cn
-include:yokaverse
+include:yokaverse @-!cn
 
 # 三七互娱
 37.com
@@ -96,3 +96,14 @@ ycgame.com
 yjwujian.cn
 # 燕云十六声
 yysls.cn
+
+# Explicit geographic exceptions from paired entity lists
+include:bluearchive @cn
+include:epicgames @cn
+include:gog @cn
+include:nintendo @cn
+include:riot @cn
+include:steam @cn
+include:ubisoft @cn
+include:xbox @cn
+include:yostar @cn

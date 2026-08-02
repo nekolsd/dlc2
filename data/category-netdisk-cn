@@ -1,8 +1,8 @@
-include:115
-include:aliyun-drive
-include:cowtransfer
-include:lanzou
-include:wenshushu
+include:115 @-!cn
+include:aliyun-drive @-!cn
+include:cowtransfer @-!cn
+include:lanzou @-!cn
+include:wenshushu @-!cn
 
 # 123云盘
 123245.com

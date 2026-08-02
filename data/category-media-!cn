@@ -1,0 +1,368 @@
+# Entertainment(games) oriented media should be added in category-entertainment[-cn]
+include:category-tech-media-!cn @-cn
+
+include:6park @-cn
+include:9news @-cn
+include:afp @-cn
+include:aljazeera @-cn
+include:ap @-cn
+include:appledaily @-cn
+include:asahi @-cn
+include:bbc @-cn
+include:bloomberg @-cn
+include:boxun @-cn
+include:c-span @-cn
+include:cbs @-cn
+include:cnbc @-cn
+include:cnbeta @-cn
+include:cnn @-cn
+include:dailymail @-cn
+include:dw @-cn
+include:economist @-cn
+include:falungong @-cn
+include:forbes @-cn
+include:fox @-cn
+include:ft @-cn
+include:ftv @-cn
+include:gannett @-cn
+include:globalvoices @-cn
+include:globo @-cn
+include:guo @-cn
+include:hketgroup @-cn
+include:hkopentv @-cn
+include:huffpost @-cn
+include:icable @-cn
+include:infowars @-cn
+include:insider @-cn
+include:kyodonews @-cn
+include:londonreal @-cn
+include:ltn @-cn
+include:mainichi @-cn
+include:manorama @-cn
+include:manoto @-cn
+include:matters @-cn
+include:mediachinesegroup @-cn
+include:medium @-cn
+include:myradio @-cn
+include:nbcuniversal @-cn
+include:neowin @-cn
+include:newscorp @-cn
+include:newsmax @-cn
+include:nhk @-cn
+include:nikkan-gendai @-cn
+include:nikkei @-cn
+include:now @-cn
+include:nytimes @-cn
+include:oan @-cn
+include:realclear @-cn
+include:rferl @-cn
+include:rossiyasegodnya @-cn
+include:rt @-cn
+include:rthk @-cn
+include:sankei @-cn
+include:scmp @-cn
+include:setn @-cn
+include:singtaonewscorp @-cn
+include:sky @-cn
+include:theguardian @-cn
+include:theinitium @-cn
+include:thomsonreuters @-cn
+include:tokyo-sports @-cn
+include:tvb @-cn
+include:udn @-cn
+include:voanews @-cn
+include:voxmedia @-cn
+include:wantmedia @-cn
+include:watchout @-cn
+include:yomiuri @-cn
+include:zaobao @-cn
+include:zee @-cn
+
+881903.com
+am730.com.hk
+americasvoice.news
+axios.com
+bbgwatch.com
+bnext.com.tw
+breitbart.com
+businessfocus.io
+businesstoday.com.tw
+businessweekly.com.tw
+caijinglengyan.com
+chinadecoding.com
+chinadigitaltimes.net
+chinaeconomicreview.com
+cmmedia.com.tw
+cna.com.tw
+cnyes.com
+cool3c.com
+coolloud.org.tw
+cup.com.hk
+cw.com.tw
+d100.net
+donga.com
+ebc.net.tw
+ettoday.net
+eventsinfocus.org
+factwire.org
+fortuneinsight.com
+freebeacon.com
+gbnews.uk
+getnews.jp
+hk01.com
+hkcitizenmedia.com
+hkcnews.com
+hkej.com
+hkgpao.com
+hongkongfp.com
+infoq.com
+inmediahk.net
+inquirer.net
+inside.com.tw
+itmedia.co.jp
+jfengtime.com
+landofhope.tv
+limedia.tw
+localpresshk.com
+ltsports.com.tw
+macaodaily.com
+maidonanews.jp
+mdnkids.com
+mirrormedia.com.tw
+mirrormedia.mg
+money-link.com.tw
+my-formosa.com
+newtalk.tw
+newyorker.com
+nextapple.com
+nownews.com
+npr.org
+on.cc
+passiontimes.hk
+peoplenews.tw
+post852.com
+qmap.pub
+realvision.com
+rfa.org
+rfi.fr
+rsf.org
+rtings.com
+shuziyimin.org
+singpao.com.hk
+sinoinsider.com
+socrec.org
+storm.mg
+taipeitimes.com
+taiwannews.com.tw
+theaffairs.com
+theatlantic.com
+thegatewaypundit.com
+thenationalpulse.com
+thenewslens.com
+thestandnews.com
+tnntoday.com
+tvbs.com.tw
+tvmost.com.hk
+twgreatnews.com
+twreporter.org
+unwire.hk
+upmedia.mg
+vjmedia.com.hk
+warroom.org
+washingtonpost.com
+watch.impress.co.jp
+wealth.com.tw
+weiyuksj.com
+wenzhao.ca
+wired.com
+ydn.com.tw
+yibaochina.com
+youlucky.com
+zerohedge.com
+zoomingin.tv
+
+# Migrated from data/category-media-ir
+# Iranian media websites
+include:aparat @-cn
+include:filimo @-cn
+
+cinematicket.org
+filmnet.ir
+irib.ir
+iribtv.ir
+irinn.ir
+jjtvn.ir
+melodify.app
+melodify.pw
+namava.ir
+qurantv.ir
+radio.ir
+radioiran.ir
+radiojavan.ir
+radiomaaref.ir
+radiopayam.ir
+radioquran.ir
+radiotehran.ir
+radiovarzesh.ir
+telewebion.com
+tmk.ir
+tv3.ir
+tv5.ir
+tv7.ir
+
+# Migrated from data/category-media-ru
+# This file contains Russian media *based in Russia*, i.e. not prosecuted by the state
+
+72.ru            # News from Tyumen and the Tyumen region
+amic.ru          # News from the Altai Krai
+e1.ru            # News from Yekaterinburg and the Sverdlovsk region
+ekat.ru          # e1`s alternative domain
+gazeta.ru        # A media outlet owned by Russian It giant "Sber"
+rambler.ru       # A media outlet owned by Russian It giant "Sber"
+
+# EurAsia Daily (EADaily, EAD), allegedly a state-controlled news outlet
+eadaily.com
+eadaily.info
+eadaily.net
+eadaily.org
+eadaily.su
+eurasiadaily.su
+
+# Migrated from data/category-media-ru-blocked
+# Media sites blocked in Russia
+# source: https://ru.wikipedia.org/wiki/Список_заблокированных_в_России_СМИ
+
+24.kg
+9tv.co.il
+activatica.org
+agents.media
+arbatmedia.kz
+arsvest.ru
+astra.press
+azathabar.com
+azattyq.org
+bellingcat.com
+berlin-visual.com
+bihus.info
+blackseanews.net
+cherta.media
+chronicles.media
+colta.ru
+currenttime.tv
+cursorinfo.co.il
+cyxymu.info
+discours.io
+dovod.online
+doxa.team
+echofm.online
+ej.ru
+ekhokavkaza.com
+euronews.com
+euroradio.fm
+fn-volga.ru
+fonge.org
+fortanga.org
+freeburyatia.org
+freemedia.io
+germania.one
+golosameriki.com
+grani.ru
+graniru.org
+groza.media
+holod.media
+hromadske.ua
+idelreal.org
+interfax.com.ua
+istories.media
+itsmycity.ru
+kasparov.ru
+kavkaz-uzel.eu
+kavkazr.com
+kedr.media
+korrespondent.net
+kovcheg.live
+krymr.com
+locals.md
+mbk-news.appspot.com
+mediazona.ca
+meduza.io
+metla.press
+mignews.com
+newizv.ru
+newtimes.ru
+novaya.media
+novayagazeta.eu
+novayagazeta.ru
+openmedia.io
+opposition-news.com
+ovd.info
+ovdinfo.legal
+ozodi.org
+paperpaper.ru
+poligon.media
+polit.ru
+portal.lviv.ua
+pravda.com
+pravda.com.ua
+proekt.media
+prosleduet.media
+provereno.media
+r4.err.ee
+radiosakharov.org
+rbc.ua
+realist.online
+republic.ru
+rferl.org
+roar-review.com
+rucriminal.info
+rus.delfi.lv
+rus.jauns.lv
+sakhalin.info
+semnasem.org
+severreal.org
+sibreal.org
+skat.media
+slavicsac.com
+snob.ru
+sobes.press
+sobesednik.com
+sobesednik.ru
+sobytiya.info
+sota.vision
+sotaproject.com
+spektr.press
+strana.news
+strana.today
+suspilne.media
+svoboda.org
+svtv-static.net
+svtv.org
+t-invariant.org
+tayga.info
+telegraf.news
+the-village.ru
+thebarentsobserver.com
+thebell.io
+theins.ru
+themoscowtimes.com
+thenewtab.io
+trv-science.ru
+tvrain.ru
+tvrain.tv
+unian.net
+unian.ua
+usa.one
+verstka.media
+vesma.today
+vesty.co.il
+voanews.com
+vot-tak.tv
+votvot.tv
+wonderzine.com
+zahav.ru
+zasekin.ru
+zerkalo.io
+zona.media
+
+# Independent non-CN media sources
+include:flibusta @-cn

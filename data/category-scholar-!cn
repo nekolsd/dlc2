@@ -1,21 +1,18 @@
 # This list contains scholarly domains that don't have access point in China Mainland.
 
-include:category-scholar-hk
-include:category-scholar-ir
-include:category-scholar-uk
-include:apa
-include:clarivate
-include:doi
-include:elsevier
-include:google-scholar
-include:ieee
-include:mit
-include:proquest
-include:sci-hub
-include:sciencedirect
-include:springer
-include:taylorfrancis
-include:z-library
+include:apa @-cn
+include:clarivate @-cn
+include:doi @-cn
+include:elsevier @-cn
+include:google-scholar @-cn
+include:ieee @-cn
+include:mit @-cn
+include:proquest @-cn
+include:sci-hub @-cn
+include:sciencedirect @-cn
+include:springer @-cn
+include:taylorfrancis @-cn
+include:z-library @-cn
 
 aacrjournals.org # AACR 美国癌症研究学会
 academic.eb.com # Britannica Academic
@@ -206,3 +203,51 @@ full:t21ipau.nikkei.co.jp
 
 full:ulrichsweb.serialssolutions.com
 full:wrds-www.wharton.upenn.edu # Compustat 财务与价格数据库
+
+# Migrated from data/category-scholar-hk
+# This list contains scholarly domains that in HK
+
+include:cityu-hk @-cn
+include:cuhk @-cn
+include:eduhk @-cn
+include:hkbu @-cn
+include:hku @-cn
+include:hkust @-cn
+include:polyu @-cn
+
+# https://www.hkdnr.hk/en/register/eligibility-required-documents/
+# https://www.jucc.edu.hk/shared-services-platforms/
+# https://www.edb.gov.hk/en/edu-system/postsecondary/local-higher-edu/institutions/index.html
+
+edu.hk
+
+# 教育.香港
+xn--wcvs22d.xn--j6w193g
+
+# Migrated from data/category-scholar-ir
+# Iranian scholar websites
+
+ac.ir
+edu.ir
+iau.ac.ir
+iranlms.ir
+jtt.ir
+sanjesh.org
+sharif.edu
+sharif.ir
+srttu.edu
+
+# Migrated from data/category-scholar-uk
+# This list contains scholarly domains that in UK
+
+include:cambridge @-cn
+include:imperialcollege @-cn
+include:oup @-cn
+include:uoliv @-cn
+
+# https://iridis.uk/ac-uk-domain-registration/
+# https://community.jisc.ac.uk/library/janet-services-documentation/terms-and-conditions-acuk
+ac.uk
+
+# Independent non-CN scholarly archives
+include:annas-archive @-cn

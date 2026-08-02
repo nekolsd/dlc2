@@ -1,40 +1,40 @@
 # Entertainment & Videos & Games & Music & Podcasts
 
-include:category-games-cn
+include:category-games-cn @-!cn
 
-include:aamgame
-include:acfun
+include:aamgame @-!cn
+include:acfun @-!cn
 include:bilibili @-!cn
-include:ciweimao
-include:dedao
-include:douyin
-include:douyu
-include:duitang
-include:fengxing
-include:fqnovel
-include:gamersky
-include:huya
+include:ciweimao @-!cn
+include:dedao @-!cn
+include:douyin @-!cn
+include:douyu @-!cn
+include:duitang @-!cn
+include:fengxing @-!cn
+include:fqnovel @-!cn
+include:gamersky @-!cn
+include:huya @-!cn
 include:iqiyi @-!cn
-include:ku6
-include:kuaikan
-include:kuaishou
-include:le
-include:lizhi
-include:manhuaren
-include:pptv
-include:qimao
-include:qingtingfm
-include:sakurafrp
-include:shuqi
-include:taihe
-include:taomee
-include:tencent-tme
-include:u17
-include:xiaoheihe
-include:xiaoyuzhou
+include:ku6 @-!cn
+include:kuaikan @-!cn
+include:kuaishou @-!cn
+include:le @-!cn
+include:lizhi @-!cn
+include:manhuaren @-!cn
+include:pptv @-!cn
+include:qimao @-!cn
+include:qingtingfm @-!cn
+include:sakurafrp @-!cn
+include:shuqi @-!cn
+include:taihe @-!cn
+include:taomee @-!cn
+include:tencent-tme @-!cn
+include:u17 @-!cn
+include:xiaoheihe @-!cn
+include:xiaoyuzhou @-!cn
 include:youku @-!cn
 include:yuewen @-!cn
-include:yy
+include:yy @-!cn
 
 # Android Emulator
 ldmnq.com
@@ -46,16 +46,16 @@ yeshen.com
 aisee.tv
 atianqi.com
 ## 百视通
-include:bestv
+include:bestv @-!cn
 ## 国广东方/CIBN
 cibn.cc
 cibntv.net
 ## 银河电视
-include:gitv
+include:gitv @-!cn
 ## 芒果TV‌
-include:hunantv
+include:hunantv @-!cn
 ## 华数TV
-include:wasu
+include:wasu @-!cn
 
 # 172Mix 舞曲音乐
 172mix.com
@@ -198,8 +198,8 @@ zongheng.com
 # - https://zh.wikipedia.org/wiki/WikiProject:电子游戏/来源考量
 # - https://zh.wikipedia.org/wiki/WikiProject:ACG/來源考量
 
-include:tgbus
-include:vgtime
+include:tgbus @-!cn
+include:vgtime @-!cn
 
 ## 18183网
 18183.com
@@ -243,3 +243,10 @@ youxiputao.com
 youxituoluo.com
 ## 游研社
 yystv.cn
+
+# Explicit geographic exceptions from paired entity lists
+include:apple-music @cn
+include:apple-podcasts @cn
+include:itunes @cn
+include:primevideo @cn
+include:youtube @cn

@@ -1,0 +1,119 @@
+# Reference: https://bitcoin.org/en/exchanges
+
+include:asproex @-cn
+include:bestchange @-cn
+include:binance @-cn
+include:bitflyer @-cn
+include:bitsquare @-cn
+include:bybit @-cn
+include:coinone @-cn
+include:deribit @-cn
+include:ethereum @-cn
+include:gateio @-cn
+include:huobi @-cn
+include:kraken @-cn
+include:kucoin @-cn
+include:lighter @-cn
+include:localbitcoins @-cn
+include:nexo @-cn
+include:okx @-cn
+include:onekey @-cn
+include:redotpay @-cn
+include:safepal @-cn
+include:straitsx @-cn
+include:trustwallet @-cn
+include:wisekey @-cn
+include:wynd @-cn
+include:zb @-cn
+
+1inch.io
+aave.com
+base.org
+bingx.com
+bitbank.cc
+bitcoin.org
+bitcoincore.org
+bitfinex.com
+bitget.com
+bitlayer.org
+bitmex.com
+bitquick.co
+bitstamp.net
+bittrex.com
+blast.io
+blockchain.com
+blockfrost.io
+btcbox.co.jp
+cex.io
+chainid.network
+clearpool.finance
+coinalyze.net
+coinbase.com
+coindesk.com
+coingate.com
+coingecko.com
+coinglass.com
+coinmap.org
+coinmarketcap.com
+coredao.org
+crypto.com
+cryptocompare.com
+cryptomus.com
+curve.fi
+cyberx.com
+debank.com
+delets.online
+dogecoin.com
+drpc.org
+dydx.exchange
+fantom.foundation
+fantom.network
+fiat24.com
+flare.network
+fundingrates.xyz
+gemini.com
+gmgn.ai
+guardarian.com
+hashflow.com
+hyperliquid.xyz
+infura.io
+invity.io
+litecoin.org
+maple.finance
+megaeth.com
+merkl.xyz
+metalpha.finance
+metamask.io
+mexc.co
+mexc.com
+mexcsensors.com
+mytokenapi.com
+nodereal.io
+oasis.io
+onemoment.cc
+onfinality.io
+opensea.io
+osl.com
+paxful.com
+payget.pro
+platov.co
+polymarket.com
+ramon.cash
+ramon.money
+ripple.com
+rsk.co
+satoshilabs.com
+solidifi.app
+stealthex.io
+taiko.xyz
+theblock.co
+thirdweb.com
+trezor.io
+truefi.io
+unisat.io
+uniswap.org
+walletconnect.com
+walletconnect.org
+web3modal.org
+wintermute.com
+zapper.fi

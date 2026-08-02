@@ -1,0 +1,7 @@
+include:apkcombo @-cn
+include:apkmirror @-cn
+include:apkpure @-cn
+
+# Uptodown
+uptodown.com
+utdstc.com

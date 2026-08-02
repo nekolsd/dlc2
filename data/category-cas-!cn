@@ -1,0 +1,47 @@
+# This list contains well-known Certificate Authorities (CA) outside China mainland.
+
+# Reference: https://en.wikipedia.org/wiki/Certificate_authority
+include:actalis @-cn
+include:amazontrust @-cn
+include:apple-pki @-cn
+include:buypass @-cn
+include:certinomis @-cn
+include:certum @-cn
+include:digicert @-cn
+include:entrust @-cn
+include:gandi @-cn
+include:globalsign @-cn
+include:godaddy @-cn
+include:google-trust-services @-cn
+include:hinet-eca @-cn
+include:hongkongpost @-cn
+include:identrust @-cn
+include:letsencrypt @-cn
+include:microsoft-pki @-cn
+include:secom @-cn
+include:sectigo @-cn
+include:sslcom @-cn
+include:starfieldtech @-cn
+include:swisssign @-cn
+include:telekom @-cn
+include:trustwave @-cn
+include:twca @-cn
+include:vodafone @-cn
+include:wisekey @-cn
+
+accv.es
+camerfirma.com
+certsign.ro
+d-trust.net
+e-szigno.hu
+e-tugra.com
+firmaprofesional.com
+fnmt.es
+harica.gr
+infocert.digital
+infocert.it
+managedpki.com
+netlock.hu
+trustcor.ca
+trustcor.com
+trustisfps.com

@@ -3,7 +3,6 @@
 # Automobiles
 include:category-automobile-cn
 # Blogs
-include:category-blog-cn
 # Software development related
 include:category-dev-cn
 # Electronic
@@ -22,9 +21,9 @@ include:category-network-security-cn
 include:category-social-media-cn
 
 # Advertisment & Analytics
-include:getui
-include:growingio
-include:jiguang
+include:getui @-!cn
+include:growingio @-!cn
+include:jiguang @-!cn
 
 # LinkFlow
 linkflowtech.com
@@ -43,9 +42,9 @@ include:category-httpdns-cn
 include:category-bank-cn
 include:category-securities-cn
 include:eastmoney @-!cn
-include:everbright
+include:everbright @-!cn
 include:pingan @-!cn
-include:taikang
+include:taikang @-!cn
 
 ## 北汽金融
 baicaf.com
@@ -89,13 +88,12 @@ wosaimg.com
 # CDN or SDWAN
 include:category-cdn-cn
 
-include:aws-cn
-include:ctyun
-include:maocloud
-include:qingcloud
-include:snodehome
-include:ucloud
-include:yunfanjiasu
+include:ctyun @-!cn
+include:maocloud @-!cn
+include:qingcloud @-!cn
+include:snodehome @-!cn
+include:ucloud @-!cn
+include:yunfanjiasu @-!cn
 
 ## 深圳市百悦通信
 100ycdn.com
@@ -169,23 +167,23 @@ thefastfile.com
 thefastimg.com
 
 # E-commerce
-include:58tongcheng
+include:58tongcheng @-!cn
 include:ctrip @-!cn
-include:dangdang
+include:dangdang @-!cn
 include:dewu @-!cn
-include:dongjiao
+include:dongjiao @-!cn
 include:jd @-!cn
-include:lianjia
-include:meituan
-include:miaomiaozhe
-include:mogujie
-include:pinduoduo
-include:smzdm
-include:suning
-include:tongcheng
-include:vancl
-include:youzan
-include:ziroom
+include:lianjia @-!cn
+include:meituan @-!cn
+include:miaomiaozhe @-!cn
+include:mogujie @-!cn
+include:pinduoduo @-!cn
+include:smzdm @-!cn
+include:suning @-!cn
+include:tongcheng @-!cn
+include:vancl @-!cn
+include:youzan @-!cn
+include:ziroom @-!cn
 
 ## 无忧易售
 51selling.com
@@ -281,10 +279,10 @@ yaduo.com
 zhuge.com
 
 # Forums
-include:b3log
-include:kechuang
-include:nga
-include:stage1st
+include:b3log @-!cn
+include:kechuang @-!cn
+include:nga @-!cn
+include:stage1st @-!cn
 
 178linux.com # Linux运维部落
 52pojie.cn # 吾爱破解
@@ -399,9 +397,9 @@ zgjx.cn
 
 # Public transportation
 ## 中国国际航空
-include:airchina
+include:airchina @-!cn
 ## 海南航空
-include:hainanairlines
+include:hainanairlines @-!cn
 ## 长安航空
 airchangan.com
 ## 桂林航空
@@ -479,15 +477,15 @@ ningtingche.com
 
 # Science & Technology & Knowledge & Scholar & Press & E-learning & Education
 include:category-education-cn
-include:category-olympiad-in-informatics
+include:category-olympiad-in-informatics-cn
 include:category-scholar-cn
 include:category-wiki-cn
-include:guokr
-include:ihuman
+include:guokr @-!cn
+include:ihuman @-!cn
 
 ## 青春北京
 ### 共青团北京市委员会信息中心
-include:bjyouth
+include:bjyouth @-!cn
 ### 知藏（北京）数据技术有限公司
 zzdtec.com
 ## 国学大师网
@@ -520,41 +518,41 @@ include:category-netdisk-cn
 include:category-ntp-cn
 include:category-outsource-cn
 
-include:51job
-include:afdian
-include:agora
-include:capitalonline
-include:chinaso
-include:chinaz
-include:colorfulclouds
-include:flowus
-include:geetest
-include:hanyi
-include:intsig
-include:jianshu
-include:jinshuju
-include:keep
-include:lagou
-include:liepin
-include:linakesi
-include:mafengwo
-include:meitu
-include:moji
-include:moonvy
-include:nowcoder
-include:polyv
-include:qweather
-include:renren
-include:suishouji
-include:tendcloud
-include:vaptcha
-include:weathercn
-include:wiwide
-include:wjx
-include:wolai
-include:zdns
-include:zhangtao
-include:zhubajie
+include:51job @-!cn
+include:afdian @-!cn
+include:agora @-!cn
+include:capitalonline @-!cn
+include:chinaso @-!cn
+include:chinaz @-!cn
+include:colorfulclouds @-!cn
+include:flowus @-!cn
+include:geetest @-!cn
+include:hanyi @-!cn
+include:intsig @-!cn
+include:jianshu @-!cn
+include:jinshuju @-!cn
+include:keep @-!cn
+include:lagou @-!cn
+include:liepin @-!cn
+include:linakesi @-!cn
+include:mafengwo @-!cn
+include:meitu @-!cn
+include:moji @-!cn
+include:moonvy @-!cn
+include:nowcoder @-!cn
+include:polyv @-!cn
+include:qweather @-!cn
+include:renren @-!cn
+include:suishouji @-!cn
+include:tendcloud @-!cn
+include:vaptcha @-!cn
+include:weathercn @-!cn
+include:wiwide @-!cn
+include:wjx @-!cn
+include:wolai @-!cn
+include:zdns @-!cn
+include:zhangtao @-!cn
+include:zhubajie @-!cn
 
 ## 容联七陌 客服 营销
 7moor-fs1.com
@@ -710,55 +708,55 @@ ewdcloud.com
 webterren.com
 
 # State Owned Companies
-include:chinapost
-include:petrochina
-include:sinopec
+include:chinapost @-!cn
+include:petrochina @-!cn
+include:sinopec @-!cn
 
 # Tech companies & Orginations
-include:aisiku # 北京艾斯酷科技有限公司
-include:akiko # 秋子酱科技
+include:aisiku @-!cn # 北京艾斯酷科技有限公司
+include:akiko @-!cn # 秋子酱科技
 include:alibaba @-!cn
 include:anker @-!cn
 include:auxgroup @-!cn # 奥克斯集团
-include:baidu
-include:beisen
-include:bluepoch
+include:baidu @-!cn
+include:beisen @-!cn
+include:bluepoch @-!cn
 include:bytedance @-!cn
 include:didi @-!cn
-include:dingdatech # 叮哒出行(杭州金通互联科技有限公司)
-include:dji
-include:gree
-include:haier
-include:hikvision
-include:hisense
-include:honor
+include:dingdatech @-!cn # 叮哒出行(杭州金通互联科技有限公司)
+include:dji @-!cn
+include:gree @-!cn
+include:haier @-!cn
+include:hikvision @-!cn
+include:hisense @-!cn
+include:honor @-!cn
 include:huawei @-!cn
-include:hupun # 杭州湖畔网络技术有限公司
-include:iflytek
-include:ishumei # 北京数美时代科技有限公司
-include:jushuitan
-include:jutongbao # 北京聚通宝科技有限公司
-include:kingsoft
-include:lenovo
-include:meizu
-include:midea
-include:narwal # 云鲸科技
+include:hupun @-!cn # 杭州湖畔网络技术有限公司
+include:iflytek @-!cn
+include:ishumei @-!cn # 北京数美时代科技有限公司
+include:jushuitan @-!cn
+include:jutongbao @-!cn # 北京聚通宝科技有限公司
+include:kingsoft @-!cn
+include:lenovo @-!cn
+include:meizu @-!cn
+include:midea @-!cn
+include:narwal @-!cn # 云鲸科技
 include:netease @-!cn
 include:oppo @-!cn
-include:qianxin
-include:qihoo360
-include:sumkoo #北京尚古创新科技有限公司
-include:tcl
+include:qianxin @-!cn
+include:qihoo360 @-!cn
+include:sumkoo @-!cn #北京尚古创新科技有限公司
+include:tcl @-!cn
 include:tencent @-!cn
-include:trustasia
-include:tongfang
+include:trustasia @-!cn
+include:tongfang @-!cn
 include:vivo @-!cn
-include:wanmei
+include:wanmei @-!cn
 include:xiaomi @-!cn
-include:xunlei
-include:youquan # 祐全科技
-include:yuanbei # 上海圆贝信息科技有限公司
-include:zte
+include:xunlei @-!cn
+include:youquan @-!cn # 祐全科技
+include:yuanbei @-!cn # 上海圆贝信息科技有限公司
+include:zte @-!cn
 
 51togic.com # 泰捷WEBOX
 avlyun.com # 安天移动安全
@@ -847,16 +845,13 @@ xinpianchang.com
 xpccdn.com
 
 # Telecommunication
-include:chinabroadnet
+include:chinabroadnet @-!cn
 include:chinamobile @-!cn
 include:chinatelecom @-!cn
-include:chinatower
+include:chinatower @-!cn
 include:chinaunicom @-!cn
 
 # 在线工具
-## IPIP ip地理位置数据库
-include:ipip @-!cn
-
 ## 白描
 baimiao.tech
 baimiaoapp.com
@@ -913,8 +908,8 @@ moulem.com
 qzhuye.com
 
 # Others
-include:8btc
-include:jibencaozuo
+include:8btc @-!cn
+include:jibencaozuo @-!cn
 
 # 应城门户网站
 chugou360.com
@@ -2032,3 +2027,106 @@ yebinnet.com
 
 # 杭州实科金人科技有限公司/杭州钱塘区人才就业服务网
 hrsecn.com
+
+# Regional categories and explicit CN exceptions
+include:category-antivirus-cn
+include:category-cas-cn
+include:category-cryptocurrency-cn
+include:category-ecommerce-cn
+include:category-enhance-gaming-cn
+include:category-finance-cn
+include:category-game-platforms-download-cn
+include:category-ip-geo-detect-cn
+include:category-number-verification-cn
+include:category-private-tracker-cn
+include:category-remote-control-cn
+include:category-speedtest-cn
+include:category-tech-entities-cn
+include:category-tech-media-cn
+include:bmw @cn
+include:bridgestone @cn
+include:tesla @cn
+include:volvo @cn
+include:mastercard @cn
+include:paypal @cn
+include:visa @cn
+include:oreilly @cn
+include:pearson @cn
+include:mapbox @cn
+include:okaapps @cn
+include:reabble @cn
+include:test-ipv6 @cn
+include:familymart @cn
+include:rb @cn
+
+# Direct advertising rules migrated from category-ads/category-ads-all
+51.la @ads
+51y5.net @ads
+ad.wang502.com @ads
+ads.huan.tv @ads
+ads.huantest.com @ads
+adservice.sigmob.cn @ads
+img-bss.csdn.net @ads
+shhs-ydd8x2.yjrmss.cn @ads
+wwads.cn @ads
+ad.12306.cn @ads
+adx.36kr.com @ads
+hubcloud.com.cn @ads
+beizi.biz @ads
+click.ali213.net @ads
+pbmp.ali213.net @ads
+adq.chinaso.com @ads
+stat.chinaso.com @ads
+mlog.hiido.com @ads
+ylog.hiido.com @ads
+ad.hpplay.cn @ads
+adc.hpplay.cn @ads
+adeng.hpplay.cn @ads
+advapi.joyplus.tv @ads
+advapikj.joyplus.tv @ads
+cdn.pocoiq.cn @ads
+oct.pocoiq.cn @ads
+dn-growing.qbox.me @ads
+g1.tagtic.cn @ads
+xy-log.tagtic.cn @ads
+das-rpt-log.ucloud.cn @ads
+telecome.cn @ads
+unioncom.cc @ads
+yfanads.cn @ads
+yfanads.com @ads
+shuzilm.cn @ads
+china-caa.org @ads
+cnaa123.com @ads
+chinaciaf.org @ads
+iabchina.cn @ads
+zxid-api.mobileservice.cn @ads
+zxid-m.mobileservice.cn @ads
+ipinyou.com @ads
+ipinyou.com.cn @ads
+optaim.com @ads
+reachmax.cn @ads
+reyun.com @ads
+static.sensorsdata.cn @ads
+zhugeapi.com @ads
+zhugeapi.net @ads
+zhugeio.com @ads
+kuyun.com @ads
+atrace.chelaile.net.cn @ads
+logs.chelaile.net.cn @ads
+analytics.umetrip.com @ads
+sensors.umetrip.com.cn @ads
+adview.cn @ads
+sigmob.com @ads
+full:pinggai0.caixin.com @ads
+full:pinggai1.caixin.com @ads
+full:pinggai2.caixin.com @ads
+full:pinggai3.caixin.com @ads
+full:pinggai4.caixin.com @ads
+full:pinggai5.caixin.com @ads
+full:pinggai6.caixin.com @ads
+full:pinggai7.caixin.com @ads
+full:pinggai8.caixin.com @ads
+full:pinggai9.caixin.com @ads
+
+# Explicit China-mainland exception from a default non-CN connectivity list
+include:connectivity-check @cn

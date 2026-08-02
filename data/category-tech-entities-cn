@@ -1,0 +1,37 @@
+# Technology entities with access points in China mainland
+
+fussengroup.com @cn
+
+# Explicit geographic exceptions from paired entity lists
+include:acer @cn
+include:adobe @cn
+include:alibabacloud @cn
+include:alphabet @cn
+include:amazon @cn
+include:amd @cn
+include:apple @cn
+include:asus @cn
+include:att @cn
+include:broadcom @cn
+include:canon @cn
+include:cisco @cn
+include:dell @cn
+include:duolingo @cn
+include:gigabyte @cn
+include:gmo-internet @cn
+include:hp @cn
+include:intel @cn
+include:kaspersky @cn
+include:louisvuitton @cn
+include:microsoft @cn
+include:nvidia @cn
+include:panasonic @cn
+include:qnap @cn
+include:qualcomm @cn
+include:razer @cn
+include:samsung @cn
+include:st @cn
+include:synology @cn
+include:ubiquiti @cn
+include:verizon @cn
+include:westerndigital @cn

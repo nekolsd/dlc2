@@ -8,7 +8,7 @@ szse.cn
 cninfo.com.cn
 
 # Securities Company 证券公司
-include:hsbc-cn
+include:hsbc-cn @-!cn
 ajzq.com
 avicsec.com
 ccnew.com

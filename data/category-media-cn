@@ -1,16 +1,16 @@
-include:36kr
-include:cctv
-include:chinanews
-include:ifanr
-include:jiemian
-include:landian
-include:phoenix
-include:ruanmei
-include:sohu
-include:tmtpost
-include:weiphone
-include:xueqiu
-include:ynet
+include:36kr @-!cn
+include:cctv @-!cn
+include:chinanews @-!cn
+include:ifanr @-!cn
+include:jiemian @-!cn
+include:landian @-!cn
+include:phoenix @-!cn
+include:ruanmei @-!cn
+include:sohu @-!cn
+include:tmtpost @-!cn
+include:weiphone @-!cn
+include:xueqiu @-!cn
+include:ynet @-!cn
 
 # 21世纪经济报
 21jingji.com
@@ -436,3 +436,8 @@ zol-img.com.cn
 zol.com.cn
 # 证券日报
 zqrb.cn
+
+# Explicit geographic exceptions from paired entity lists
+include:hketgroup @cn
+include:sky @cn
+include:tvb @cn

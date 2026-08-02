@@ -4,102 +4,102 @@
 include:category-ai-!cn
 
 # Advertisment & Analytics
-include:pubmatic
-include:taboola
+include:pubmatic @-cn
+include:taboola @-cn
 
 fullstory.com
 scorecardresearch.com
 
 # Anti-censorship & Anti-GFW & Privacy protection & VPN tools
-include:category-anticensorship
-include:category-proxy-tunnels
+include:category-anticensorship-!cn
+include:category-proxy-tunnels-!cn
 
 # Art & Design & Photography
-include:artstation
-include:dribbble
-include:dyna
-include:fontsinuse
-include:gettyimages
-include:glyphs
-include:jiyukobo
-include:monotype
-include:morisawa
-include:pinterest
-include:realtype
-include:typenetwork
-include:typography
-include:webtype
+include:artstation @-cn
+include:dribbble @-cn
+include:dyna @-cn
+include:fontsinuse @-cn
+include:gettyimages @-cn
+include:glyphs @-cn
+include:jiyukobo @-cn
+include:monotype @-cn
+include:morisawa @-cn
+include:pinterest @-cn
+include:realtype @-cn
+include:typenetwork @-cn
+include:typography @-cn
+include:webtype @-cn
 
 bunka.go.jp
 uxthemes.com
 
 # Automobile
-include:bmw
-include:bridgestone
-include:tesla
-include:volvo
+include:bmw @-cn
+include:bridgestone @-cn
+include:tesla @-cn
+include:volvo @-cn
 
 # Bank & Finance
-include:category-finance
-include:mastercard
-include:paypal
-include:softbank
-include:visa
+include:category-finance-!cn
+include:mastercard @-cn
+include:paypal @-cn
+include:softbank @-cn
+include:visa @-cn
 ## アプリペイ
 app-pay.jp
 
 # CDN companies & Services
 include:category-cdn-!cn
 
-include:awempire
-include:scaleflex
-include:wistia
+include:awempire @-cn
+include:scaleflex @-cn
+include:wistia @-cn
 
 # Certificate authorities
-include:category-cas
+include:category-cas-!cn
 
 # Communications
-include:category-communication
+include:category-communication-!cn
 
 # Cryptocurrency
-include:category-cryptocurrency
+include:category-cryptocurrency-!cn
 
 # E-commerce
-include:category-ecommerce
+include:category-ecommerce-!cn
 
 # E-learning & Knowledge & Press & Scholar & Science & Technology
-include:anandtech
-include:betterexplained
-include:brilliant
+include:anandtech @-cn
+include:betterexplained @-cn
+include:brilliant @-cn
 include:category-scholar-!cn
-include:cern
-include:chinapower
-include:cnet
-include:code
-include:codecademy
-include:codeforces
-include:coursera
-include:edx
-include:egghead
-include:embl
-include:freecodecamp
-include:khanacademy
-include:laracasts
-include:libgen
-include:lifewire
-include:masterclass
-include:mzed
-include:oreilly
-include:pearson
-include:sitepoint
-include:skillshare
-include:spiceworks
-include:techtimes
-include:ted
-include:udacity
-include:udemy
-include:w3schools
-include:zotero
+include:cern @-cn
+include:chinapower @-cn
+include:cnet @-cn
+include:code @-cn
+include:codecademy @-cn
+include:codeforces @-cn
+include:coursera @-cn
+include:edx @-cn
+include:egghead @-cn
+include:embl @-cn
+include:freecodecamp @-cn
+include:khanacademy @-cn
+include:laracasts @-cn
+include:libgen @-cn
+include:lifewire @-cn
+include:masterclass @-cn
+include:mzed @-cn
+include:oreilly @-cn
+include:pearson @-cn
+include:sitepoint @-cn
+include:skillshare @-cn
+include:spiceworks @-cn
+include:techtimes @-cn
+include:ted @-cn
+include:udacity @-cn
+include:udemy @-cn
+include:w3schools @-cn
+include:zotero @-cn
 
 ankiuser.net
 ankiweb.net
@@ -108,133 +108,131 @@ geogebra.org
 wolframalpha.com
 
 # Entertainment & Games & Music & Podcasts & Videos
-include:category-entertainment
+include:category-entertainment-!cn
 
 # File & Image & Video hosting
 include:category-netdisk-!cn
 
-include:0x0
-include:casimages
-include:cloudinary
-include:gfycat
-include:imagebam
-include:imagecurl
-include:imageshack
-include:imagetwist
-include:imgbb
-include:imgur
-include:pixhost
-include:postimages
-include:pstorage
-include:rumble
-include:streamable
+include:0x0 @-cn
+include:casimages @-cn
+include:cloudinary @-cn
+include:gfycat @-cn
+include:imagebam @-cn
+include:imagecurl @-cn
+include:imageshack @-cn
+include:imagetwist @-cn
+include:imgbb @-cn
+include:imgur @-cn
+include:pixhost @-cn
+include:postimages @-cn
+include:pstorage @-cn
+include:rumble @-cn
+include:streamable @-cn
 
 # Forums & Social network
-include:category-forums
+include:category-forums-!cn
 include:category-social-media-!cn
 
 # Media & News & Press
-include:category-media
-include:pugpig
+include:category-media-!cn
+include:pugpig @-cn
 
 # Organizations
-include:category-orgs
+include:category-orgs-!cn
 
 # Porn
-include:category-porn
+include:category-porn-!cn
 
 # Services & Softwares
-include:category-android-app-download
-include:category-antivirus
+include:category-android-app-download-!cn
+include:category-antivirus-!cn
 include:category-browser-!cn
-include:category-consent-management
-include:category-enhance-gaming
-include:category-mobile-repair
-include:category-ntp
-include:category-password-management
-include:category-urlshortner
-include:category-web-archive
-include:decryptipastore # iOS
+include:category-consent-management-!cn
+include:category-enhance-gaming-!cn
+include:category-mobile-repair-!cn
+include:category-ntp-!cn
+include:category-password-management-!cn
+include:category-url-shortener-!cn
+include:category-web-archive-!cn
+include:decryptipastore @-cn # iOS
 
-include:rsshub
-include:rsshub-3rd
+include:rsshub @-cn
+include:rsshub-3rd @-cn
 
-include:accuweather
-include:adblock
-include:adblockplus
-include:addtoany
-include:adguard
-include:aptoide
-include:arphic
-include:blender
-include:brightcove
-include:buymeacoffee
-include:chatango
-include:cloudconvert
-include:contentful
-include:cuttly
-include:disqus
-include:duckduckgo
-include:easylist
-include:entermediadb
-include:esri
-include:evernote
-include:faststone
-include:feedly
-include:figma
-include:gofundme
-include:gravatar
-include:hcaptcha
-include:heroku
-include:hurricaneelectric
-include:iina
-include:infrapedia
-include:inoreader
-include:isgd
-include:jwplayer
-include:kindle4rss
-include:kodi
-include:liberapay
-include:localizejs
-include:madshi
-include:mapbox
-include:netlify
-include:notion
-include:okaapps
-include:opencollective
-include:organicmaps
-include:pastebin
-include:patreon
-include:picsee
-include:pingpe
-include:pingsx
-include:playcover
-include:quip
-include:reabble
-include:rebrandly
-include:reurl
-include:sb
-include:setapp
-include:sharethis
-include:slideshare
-include:sourceforge
-include:squareup
-include:startpage
-include:steemit
-include:svp
-include:test-ipv6
-include:tex
-include:tidelift
-include:trello
-include:tumblr
-include:tutanota
-include:twilio
-include:vercel
-include:wix
-include:zendesk
-include:zeplin
-include:zoho
-include:zoom
+include:accuweather @-cn
+include:adblock @-cn
+include:adblockplus @-cn
+include:addtoany @-cn
+include:adguard @-cn
+include:aptoide @-cn
+include:arphic @-cn
+include:blender @-cn
+include:brightcove @-cn
+include:buymeacoffee @-cn
+include:chatango @-cn
+include:cloudconvert @-cn
+include:contentful @-cn
+include:cuttly @-cn
+include:disqus @-cn
+include:duckduckgo @-cn
+include:easylist @-cn
+include:entermediadb @-cn
+include:esri @-cn
+include:evernote @-cn
+include:faststone @-cn
+include:feedly @-cn
+include:figma @-cn
+include:gofundme @-cn
+include:gravatar @-cn
+include:hcaptcha @-cn
+include:heroku @-cn
+include:hurricaneelectric @-cn
+include:iina @-cn
+include:infrapedia @-cn
+include:inoreader @-cn
+include:isgd @-cn
+include:jwplayer @-cn
+include:kindle4rss @-cn
+include:kodi @-cn
+include:liberapay @-cn
+include:localizejs @-cn
+include:madshi @-cn
+include:mapbox @-cn
+include:netlify @-cn
+include:notion @-cn
+include:okaapps @-cn
+include:opencollective @-cn
+include:organicmaps @-cn
+include:pastebin @-cn
+include:patreon @-cn
+include:picsee @-cn
+include:pingpe @-cn
+include:pingsx @-cn
+include:quip @-cn
+include:reabble @-cn
+include:rebrandly @-cn
+include:reurl @-cn
+include:sb @-cn
+include:setapp @-cn
+include:sharethis @-cn
+include:slideshare @-cn
+include:sourceforge @-cn
+include:squareup @-cn
+include:startpage @-cn
+include:steemit @-cn
+include:svp @-cn
+include:test-ipv6 @-cn
+include:tex @-cn
+include:tidelift @-cn
+include:tumblr @-cn
+include:tutanota @-cn
+include:twilio @-cn
+include:vercel @-cn
+include:wix @-cn
+include:zendesk @-cn
+include:zeplin @-cn
+include:zoho @-cn
+include:zoom @-cn
 
 ## Aurora Open Source Software (https://gitlab.com/AuroraOSS)
 auroraoss.com
@@ -267,61 +265,442 @@ osmand.net
 xiaomiflash.com
 
 ## Translators & Dictionaries
-include:linguee
+include:linguee @-cn
 collinsdictionary.com
 ldoceonline.com
 immersivetranslate.com # 沉浸式翻译 (国际版)
 imtintl.com # 沉浸式翻译 (国际版)
 
 # Software development
-include:category-dev
+include:category-dev-!cn
 
 # Tech companies
-include:category-companies
+include:category-tech-entities-!cn
 
 # Torrent websites
-include:1337x
-include:btdig
-include:demonoid
-include:nyaa
-include:piratebay
-include:rarbg
+include:1337x @-cn
+include:btdig @-cn
+include:demonoid @-cn
+include:nyaa @-cn
+include:piratebay @-cn
+include:rarbg @-cn
 dmhy.org
 rutor.info
 
 # VPN services
-include:category-vpnservices
+include:category-vpnservices-!cn
 
 # Wiki
-include:fandom
-include:miraheze
-include:scp
-include:translatewiki
-include:wikidot
-include:wikihow
-include:wikimedia
+include:fandom @-cn
+include:miraheze @-cn
+include:scp @-cn
+include:translatewiki @-cn
+include:wikidot @-cn
+include:wikihow @-cn
+include:wikimedia @-cn
 
 atwiki.jp
 touhouwiki.net
 wiki.gg
 
 # Others
-include:avaxhome
-include:espressif @!cn
-include:familymart
-include:fzdm
-include:hkedcity
-include:huanghuagang
-include:lavteam
-include:mcdonalds
-include:rb
-include:scenesource
-include:starbucks
-include:tsquare
-include:windy
-include:xdty
-include:xingrz
+include:avaxhome @-cn
+include:familymart @-cn
+include:fzdm @-cn
+include:hkedcity @-cn
+include:huanghuagang @-cn
+include:lavteam @-cn
+include:mcdonalds @-cn
+include:rb @-cn
+include:scenesource @-cn
+include:starbucks @-cn
+include:tsquare @-cn
+include:windy @-cn
+include:xdty @-cn
+include:xingrz @-cn
 
 avermedia.com
 sinyalee.com
 zhangzhehan.net
+
+# Iran-local services migrated from the retired category-ir view
+# Iranian websites or domains that are intended to be accessed from Iranian IP addresses (though this may not necessarily apply to all of them).
+# Hence, it is recommended to utilize direct connection for this category.
+
+# Iran TLDs
+
+
+# Conglomerate company
+
+# Blog
+blogfa.com
+blogsky.com
+loxblog.com
+niniweblog.com
+rozblog.com
+
+# Maps
+balad.ir
+neshan.org
+raah.ir
+
+# Sport
+varzesh3.com
+
+# Financial
+isignal.ir
+signalpardazgroup.com
+tgju.org
+
+# Cars
+bama.ir
+car.ir
+ikco.ir
+karnameh.com
+khodro45.com
+saipacorp.com
+
+# Misc
+porsline.ir
+time.ir
+
+# Jobs
+jobinja.com
+jobinja.ir
+jobinjacdn.com
+
+beytoote.com
+setare.com
+tebyan.net
+
+# Courier Services
+dekapost.com
+mahex.com
+miare.ir
+podro.com
+tipax.ir
+tipaxco.com
+
+# Russia-local services migrated from the retired category-ru view
+ru.com
+ru.net
+
+# - There is `[domain:]ru` in this list (from tld-ru), which matches all `*.ru` domains
+# - Redundant subdomains (full/domain type without attr) will be trimed by main.go
+#   In this list, `*.ru` domains without attr are redundant for the program and will not contribute to `geosite:category-ru`
+# - You can still add `*.ru` domains here if you want
+
+# Subcategories
+
+# Russian companies
+# Not include:habr #3087
+# Not include:livejournal #3715
+
+# Bank & Finance & Insurance & Securities
+## Credit History Bureaus
+credistory.ru
+nbki.ru
+## Currency and stock exchanges
+moex.com   # Moscow Stock Exchange
+spvb.ru    # Saint-Petersburg Stock Exchange
+## Card & Document delivery
+efin.ru
+## Financial marketplace
+banki.ru
+finuslugi.ru
+## Investment
+sistema-capital.com
+## Mir payment system
+mironline.ru
+mirpayonline.ru
+## National Payment Card System
+nspk.ru
+## Tipping service
+netmonet.co
+tips.tips
+
+# Telecom operators
+adygtelecom.com    # Adygea Telephone Company, regional operator
+beeline.ru
+dom.ru
+mcc250.pub.3gppnetwork.org # Mobile IMS
+
+# Other services
+3ebra.net          # Zebra Net Bureau, web development agency
+apptrackpets.com   # Pet GPS tracker service (Yandex Cloud, reg.ru)
+flomni.com         # Omnichannel communications platform
+foto-planeta.com   # Photo encyclopedia of settlements
+gazfond-pn.ru      # Non-state pension fund GAZFOND pension savings
+litres.ru          # E-book and audiobook service
+meteoinfo.ru       # Hydrometeorological Center of Russia
+ngenix.net         # NGENIX is a Russian provider of acceleration and security services for public web resources
+nplus1.ru          # N+1, popular science magazine
+ognihome.com       # OGNI HOME resident portal
+pochta.ru          # Russian post
+ponyexpress.ru     # Courier delivery service
+qms.ru             # Russian internet speed testing service
+randomgodbot.com   # Telegram randomizer bot
+srv-hub.org        # Website buider
+t1.cloud           # Russian cloud storage provider
+taxsee.com         # Taxi for business (self-employed drivers)
+vimu.tv            # Vimu Media Player
+yourgood.app       # CRM for small business
+
+## eXpress corporate messenger
+corp.express
+express.ms
+public.express
+xlnk.ms
+
+## Russian 2FA/MFA provider
+mfa.center
+multifactor.ru
+
+## Ads and tracking
+adriver.ru @ads
+flocktory.com @ads
+roistat.com @ads
+targetads.io @ads
+
+# Turkmenistan-local services migrated from the retired category-tm view
+# Turkmenistan
+
+# Telecom
+100haryt.com
+altynachar.com
+ashgabat.in
+ashgabatmarket.com
+bagdan.biz
+bd-travel.com
+bereketliatyz.biz
+bilettm.com
+burkut.biz
+chozgut.com
+cv-dent.com
+dagetek.com
+dempromotion.com
+dunyabelli.com
+gold-computers.com
+harman.consulting
+ilkinji.com
+linkm.me
+linkmessenger.me
+ogt-turkmenistan.com
+paknesil.com
+sanly.pro
+sumbar-computer.com
+tehnikadunyasi.com
+tolkuchka.bar
+tpsadvertising.com
+ulgamda.com
+yeketak.com
+yovshan.com
+yukleapp.com
+yupekchi.com
+zamanturkmenistan.com
+
+# Leased Line Customers
+akyllytilsimat.com
+alfarhatbarakaty.com
+aryketek.com
+atavatan-turkmenistan.com
+atavatantv.com
+aydym.com
+belet.me
+beletapis.com
+gipertm.com
+globustm.com
+hasaphesip.com
+imdatelektronika.com
+makulhyzmat.com
+makulsozluk.com
+markayoly.com
+markazona.com
+nesipetsin.com
+nesipetsin.info
+nesiptextile.com
+orient.tm
+pikir.biz
+shaylan.biz
+tapgo.biz
+tmcars.info
+turkmen-tranzit.com
+turkmenlawyer.com
+turkmenportal.com
+unite-gaming.com
+ymbdoganlar.com
+ynamly.biz
+zerlitm.com
+
+gapyr.ga
+gozleg.com
+horjun.online
+tmstart.com
+
+asmanexpress.com
+jetcompany.ru
+ynamdar.com
+
+turkmenagro.com
+
+ojar.asia
+
+# Iranian advertising rules migrated from category-ads-ir
+adivery.com @ads
+adivery.ir @ads
+kaprila.com @ads
+najva.com @ads
+sabavision.com @ads
+tapsell.ir @ads
+yektanet.com @ads
+
+# Entity lists formerly grouped by category-ir/category-ru
+include:snapp @-cn
+include:cdek @-cn
+include:comssone @-cn
+include:gismeteo @-cn
+include:kontur @-cn
+include:myoffice-ru @-cn
+include:netcraze @-cn
+include:positive-technologies @-cn
+include:servicepipe @-cn
+include:skyeng @-cn
+include:whoosh @-cn
+
+# Regional categories and explicit !CN exceptions
+include:category-betting-!cn
+include:category-bourse-!cn
+include:category-ddns-!cn
+include:category-doh-!cn
+include:category-education-!cn
+include:category-electronic-!cn
+include:category-emby-!cn
+include:category-game-platforms-download-!cn
+include:category-gov-!cn
+include:category-insurance-!cn
+include:category-ip-geo-detect-!cn
+include:category-medicine-!cn
+include:category-news-!cn
+include:category-payment-!cn
+include:category-private-tracker-!cn
+include:category-public-tracker-!cn
+include:category-retail-!cn
+include:category-shopping-!cn
+include:category-speedtest-!cn
+include:category-stun-!cn
+include:category-tech-!cn
+include:category-travel-!cn
+include:category-voip-!cn
+include:eastmoney @!cn
+include:pingan @!cn
+include:ctrip @!cn
+include:dewu @!cn
+include:jd @!cn
+include:alibaba @!cn
+include:anker @!cn
+include:auxgroup @!cn
+include:bytedance @!cn
+include:didi @!cn
+include:huawei @!cn
+include:netease @!cn
+include:oppo @!cn
+include:tencent @!cn
+include:vivo @!cn
+include:xiaomi @!cn
+include:chinamobile @!cn
+include:chinatelecom @!cn
+include:chinaunicom @!cn
+
+# Direct advertising rules migrated from category-ads/category-ads-all
+a.adtng.com @ads
+aaxads.com @ads
+ad-srv.net @ads
+adbutter.net @ads
+addthisedge.com @ads
+ads.trafficjunky.net @ads
+ads.wteam.xyz @ads
+adtechus.com @ads
+adtrue.com @ads
+adxprtz.com @ads
+cdn.advertserve.com @ads
+cdn.banclip.com @ads
+cfts1tifqr.com @ads
+contentabc.com @ads
+cretgate.com @ads
+data.flurry.com @ads
+decide.mixpanel.com @ads
+emogi.com @ads
+ero-advertising.com @ads
+eroadvertising.com @ads
+evt.mxplay.com @ads
+exoclick.com @ads
+exosrv.com @ads
+go2.global @ads
+gozendata.com @ads
+gz-data.com @ads
+gzads.com @ads
+imglnkc.com @ads
+imglnkd.com @ads
+inner-active.mobi @ads
+innovid.com @ads
+jads.co @ads
+jl3.yjaxa.top @ads
+js-agent.newrelic.com @ads
+juicyads.com @ads
+kepler-37b.com @ads
+leanplum.com @ads
+lqc006.com @ads
+moat.com @ads
+moatads.com @ads
+mobwithad.com @ads
+mopub.com @ads
+onesignal.com @ads
+realsrv.com @ads
+s4yxaqyq95.com @ads
+ssp.api.tappx.com @ads
+static.hotjar.com @ads
+static.javhd.com @ads
+tm-banners.gamingadult.com @ads
+trafficfactory.biz @ads
+tsyndicate.com @ads
+uberads.com @ads
+applovin.com @ads
+applvn.com @ads
+appsflyersdk.com @ads
+toboads.com @ads
+analytics-data.io @ads
+atom-data.io @ads
+ironbeast.io @ads
+ad.unimhk.com @ads
+full:logs.ads.vungle.com @ads
+pub.network @ads
+1rx.io @ads
+7box.vip @ads
+ad-delivery.net @ads
+adcolony.com @ads
+adinplay.com @ads
+adnxs.com @ads
+advertserve.com @ads
+casalemedia.com @ads
+contextual.media.net @ads
+cpmstar.com @ads
+demdex.net @ads
+httpool.com @ads
+lijit.com @ads
+mfadsrvr.com @ads
+mgid.com @ads
+ns1p.net @ads
+spotxchange.com @ads
+unimhk.com @ads
+upapi.net @ads
+
+# Non-CN advertising and analytics entities formerly referenced by category-ads-all
+include:adjust @-cn
+include:clearbit @-cn
+include:ogury @-cn
+include:openx @-cn
+include:segment @-cn
+include:supersonic @-cn
+
+# Connectivity checks default to outside China mainland
+include:connectivity-check @-cn

@@ -1,6 +1,6 @@
-include:dropbox
-include:mega
-include:onedrive
-include:pikpak
-include:terabox
-include:usersdrive
+include:dropbox @-cn
+include:mega @-cn
+include:onedrive @-cn
+include:pikpak @-cn
+include:terabox @-cn
+include:usersdrive @-cn

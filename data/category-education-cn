@@ -1,19 +1,19 @@
-include:category-mooc-cn
+include:category-mooc-cn @-!cn
 
-include:17zuoye
-include:applysquare
-include:hugecore
-include:hujiang
-include:koolearn
-include:schoopia
-include:shanbay
-include:xueersi
-include:yuanfudao
+include:17zuoye @-!cn
+include:applysquare @-!cn
+include:hugecore @-!cn
+include:hujiang @-!cn
+include:koolearn @-!cn
+include:schoopia @-!cn
+include:shanbay @-!cn
+include:xueersi @-!cn
+include:yuanfudao @-!cn
 
 edu.cn
 
 # 雨课堂
-include:yuketang
+include:yuketang @-!cn
 ## 雨豆课堂
 yudou.cn
 ## 雨实验

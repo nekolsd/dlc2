@@ -1,15 +1,15 @@
 # This list contains social media platforms outside China mainland.
 
-include:bluesky
-include:facebook
-include:instagram
-include:linkedin
-include:misskey
-include:mixi
-include:ok
-include:threads
-include:twitter
-include:vk
+include:bluesky @-cn
+include:facebook @-cn
+include:instagram @-cn
+include:linkedin @-cn
+include:misskey @-cn
+include:mixi @-cn
+include:ok @-cn
+include:threads @-cn
+include:twitter @-cn
+include:vk @-cn
 
 onlyfans.com
 truthsocial.com
@@ -22,3 +22,23 @@ joinmastodon.org
 mastodon.online
 mastodon.social
 pawoo.net
+
+# Migrated from data/category-social-media-ir
+# This list contains social media platforms inside Iran.
+
+bale.ai
+eitaa.com
+eitaa.ir
+gap.im
+gaplication.com
+mizito.ir
+niniban.com
+ninisite.com
+rubika.ir
+splus.ir
+virasty.com
+
+
+# Explicit geographic exceptions from paired entity lists
+include:sina @!cn
+include:xiaohongshu @!cn

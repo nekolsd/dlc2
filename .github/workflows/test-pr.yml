@@ -40,6 +40,7 @@ jobs:
           mv ../dlc.dat_plain.yml ../BASE-${{ github.run_number }}-dlc.yml
           # Head files
           go run ./main.go --datapath=./data --outputdir=../
+          go run ./cmd/dataaudit --datapath=./data --inputdata=../dlc.dat --config=./dataaudit.json
           go run ./cmd/datdump/main.go --inputdata=../dlc.dat --outputdir=../ --exportlists=_all_
           mv ../dlc.dat ../TEST-${{ github.run_number }}-dlc.dat
           mv ../dlc.dat_plain.yml ../TEST-${{ github.run_number }}-dlc.yml

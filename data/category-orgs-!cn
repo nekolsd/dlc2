@@ -1,0 +1,30 @@
+# This list contains organizations outside China mainland.
+
+include:creativecommons @-cn
+include:csis @-cn
+include:emojipedia @-cn
+include:f-droid @-cn
+include:grapheneos @-cn
+include:ieee @-cn
+include:metabrainz @-cn
+include:nist @-cn
+include:openstreetmap @-cn
+include:paskoocheh @-cn
+include:peppy @-cn
+include:ruleoflaw @-cn
+
+aomedia.org
+atypi.org
+change.org
+globalsecurity.org
+iana.org
+iccf.com
+ietf.org
+itu.int
+opte.org
+smpte.org
+un.org
+w3.org
+who.int
+wi-fi.org
+wto.org

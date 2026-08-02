@@ -1,0 +1,60 @@
+include:adidas @-cn
+include:airbnb @-cn
+include:bestbuy @-cn
+include:booking @-cn
+include:books @-cn
+include:costco @-cn
+include:coupang @-cn
+include:craigslist @-cn
+include:dmm @-cn
+include:ebay @-cn
+include:ebuyer @-cn
+include:eneba @-cn
+include:farfetch @-cn
+include:ggsel @-cn
+include:gucci @-cn
+include:hm @-cn
+include:homedepot @-cn
+include:ikea @-cn
+include:miniso @-cn
+include:momo @-cn
+include:muji @-cn
+include:nike @-cn
+include:nordstrom @-cn
+include:pchome @-cn
+include:rakuten @-cn
+include:ruten @-cn
+include:shopee @-cn
+include:shopify @-cn
+include:suruga-ya @-cn
+include:target @-cn
+include:technogym @-cn
+include:walmart @-cn
+include:wish @-cn
+
+allkeyshop.com
+axbdoll.com.tw
+gamewtb.com
+gg.deals
+i69.com.tw
+kinguin.net
+pornhubapparel.com
+readmoo.com
+redino.tw
+templatemonster.com
+
+# Migrated from data/category-ecommerce-ru
+include:autoru @-cn
+include:avito @-cn
+include:cian @-cn
+include:flowwow @-cn
+include:funpay @-cn
+include:ozon @-cn
+include:wildberries @-cn
+
+# drom
+drom.ru
+rdrom.ru
+
+# Independent non-CN commerce services
+include:newegg @-cn

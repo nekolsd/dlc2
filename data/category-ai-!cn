@@ -1,23 +1,23 @@
-include:anthropic
-include:bytedance-ai-!cn
-include:cerebras
-include:comfy
-include:cursor
-include:elevenlabs
-include:envato
-include:github-copilot
-include:google-deepmind
-include:groq
-include:huggingface
-include:jetbrains-ai
-include:liveperson
-include:manus
-include:openai
-include:perplexity
-include:poe
-include:windsurf
-include:xai
-include:youmind
+include:anthropic @-cn
+include:bytedance-ai-!cn @-cn
+include:cerebras @-cn
+include:comfy @-cn
+include:cursor @-cn
+include:elevenlabs @-cn
+include:envato @-cn
+include:github-copilot @-cn
+include:google-deepmind @-cn
+include:groq @-cn
+include:huggingface @-cn
+include:jetbrains-ai @-cn
+include:liveperson @-cn
+include:manus @-cn
+include:openai @-cn
+include:perplexity @-cn
+include:poe @-cn
+include:windsurf @-cn
+include:xai @-cn
+include:youmind @-cn
 
 # CodeRabbit
 coderabbit.ai
@@ -70,3 +70,36 @@ sider.ai
 spicywriter.com
 tapnow.ai
 tripo3d.ai
+
+# Migrated from data/category-ai-ru
+# Aiesa (AI assistant)
+aiesa.ru
+
+# Yandex Alice
+alice.yandex.net
+alice.yandex.ru
+alicepro.yandex.ru
+
+# CopyMonkey (AI copywriter)
+copymonkey.app
+
+# Gerwin (AI copywriter)
+gerwin.io
+
+# Sberbank GigaChat
+giga.chat
+
+# GPTunnel (LLM aggregator)
+gptunnel.ru
+
+# Polza (LLM aggregator)
+polza.ai
+
+# RoboText (AI text generator)
+robotext.io
+
+# RuGPT (AI text generator)
+rugpt.io
+
+# Tokenator (LLM aggregator)
+tokenator.top

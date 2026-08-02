@@ -1,7 +1,7 @@
-include:aiqicha
-include:qcc
-include:qixin
-include:tianyancha
+include:aiqicha @-!cn
+include:qcc @-!cn
+include:qixin @-!cn
+include:tianyancha @-!cn
 
 qichamao.com
 qyyjt.cn

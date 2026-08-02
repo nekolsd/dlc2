@@ -1,5 +1,5 @@
-include:bestore
-include:lkcoffee
+include:bestore @-!cn
+include:lkcoffee @-!cn
 
 # 麦当劳中国
 include:mcdonalds @cn

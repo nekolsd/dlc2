@@ -1,0 +1,8 @@
+# IP and geolocation detection services with access points in China mainland
+
+include:ipip @-!cn
+
+ipify.cn @cn
+iplark.com @cn
+ipw.cn @cn
+whois.pconline.com.cn @cn

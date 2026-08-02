@@ -1,0 +1,20 @@
+# DONOT include:category-bank-cn
+include:category-bank-!cn @-cn
+
+include:fibank @-cn
+include:futu @-cn
+include:hsbc @-cn
+include:ibkr @-cn
+include:ifast @-cn
+include:itiger @-cn
+include:longbridge @-cn
+include:n26 @-cn
+include:schwab @-cn
+include:standardchartered @-cn
+include:stripe @-cn
+include:wise @-cn
+
+fxcorporate.com
+jivara.global
+mql5.com
+tradingview.com

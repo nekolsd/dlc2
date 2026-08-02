@@ -1,23 +1,23 @@
-include:aixcoder
-include:apifox
-include:apipost
-include:baltamatica
-include:cnblogs
-include:csdn
+include:aixcoder @-!cn
+include:apifox @-!cn
+include:apipost @-!cn
+include:baltamatica @-!cn
+include:cnblogs @-!cn
+include:csdn @-!cn
 include:deepin @-!cn
-include:goproxy
-include:huawei-dev
-include:juejin
-include:kuaiyikeji
-include:oschina
-include:pgyer
-include:pingcap
-include:rubychina
-include:segmentfault
-include:sxl
-include:tencent-dev
-include:ubuntukylin
-include:unitychina
+include:goproxy @-!cn
+include:huawei-dev @-!cn
+include:juejin @-!cn
+include:kuaiyikeji @-!cn
+include:oschina @-!cn
+include:pgyer @-!cn
+include:pingcap @-!cn
+include:rubychina @-!cn
+include:segmentfault @-!cn
+include:sxl @-!cn
+include:tencent-dev @-!cn
+include:ubuntukylin @-!cn
+include:unitychina @-!cn
 
 aardio.com
 cocos.com
@@ -31,3 +31,10 @@ pingcode.com
 tipdm.org
 weboss.hk # 网博士
 zuidaima.com
+
+# Explicit geographic exceptions from paired entity lists
+include:apple-dev @cn
+include:firebase @cn
+include:jetbrains @cn
+include:microsoft-dev @cn
+include:thelinuxfoundation @cn

@@ -1,0 +1,67 @@
+include:category-ipfs-!cn @-cn
+include:ceno @-cn
+include:citizenlab @-cn
+include:epicbrowser @-cn
+include:greatfire @-cn
+include:haveibeenpwned @-cn
+include:lantern @-cn
+include:paskoocheh @-cn
+include:softether @-cn
+include:torproject @-cn
+include:v2ray @-cn
+include:vpngate @-cn
+include:remnawave @-cn
+
+full:trojan-gfw.github.io
+full:xtls.github.io
+
+ahmia.fi
+akasha.world
+browserleaks.com
+bypasscensorship.org
+censorship.ai
+clashyun.com
+dat.foundation
+democracy.earth
+eff.org
+ffprofile.com
+freenetproject.org
+fteproxy.org
+geti2p.net
+getoutline.org
+gfw.report
+guardianproject.info
+happ.info
+happ.su
+hiddify.com
+jitsi.org
+lokinet.org
+metacubex.one
+ntc.party
+onionshare.org
+ooni.org
+openvpn.net
+privacytools.io
+proxifier.com
+psiphon.ca
+psiphon3.com
+sagernet.org
+shadowsocks.org
+sing-box.app
+sspanel.net
+stunnel.org
+telex.cc
+tribler.org
+tunsafe.com
+turkeyblocks.org
+twister.net.co
+uproxy.org
+vpnrouter.homes
+vuvuzela.io
+whonix.org
+wikileaks.org
+wireguard.com
+zeronet.io
+
+# Tor anonymity network
+include:tor @-cn

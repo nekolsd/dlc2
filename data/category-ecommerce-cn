@@ -1,0 +1,16 @@
+# Regional category generated from explicit rule attributes
+
+# Explicit geographic exceptions from paired entity lists
+include:adidas @cn
+include:bestbuy @cn
+include:booking @cn
+include:ebay @cn
+include:farfetch @cn
+include:gucci @cn
+include:hm @cn
+include:ikea @cn
+include:miniso @cn
+include:muji @cn
+include:nike @cn
+include:shopee @cn
+include:walmart @cn

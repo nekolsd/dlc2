@@ -1,7 +1,7 @@
-include:ceno
-include:epicbrowser
-include:firefox
-include:torproject
+include:ceno @-cn
+include:epicbrowser @-cn
+include:firefox @-cn
+include:torproject @-cn
 
 # chromium
 chrome

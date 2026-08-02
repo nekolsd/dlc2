@@ -2,9 +2,9 @@ include:boc @-!cn
 include:ccb @-!cn
 include:citic @-!cn
 include:cmb @-!cn
-include:hsbc-cn
+include:hsbc-cn @-!cn
 include:icbc @-!cn
-include:unionpay
+include:unionpay @-!cn
 
 abchina.com
 bankcomm.cn

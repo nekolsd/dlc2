@@ -50,7 +50,7 @@ unispc.com
 uniswdc.com
 
 # 嘉立创集团
-include:jlc
+include:jlc @-!cn
 
 # 聆思科技
 listenai.com
@@ -82,4 +82,4 @@ wch.cn
 wch-ic.com
 
 # 长江存储
-include:ymtc
+include:ymtc @-!cn

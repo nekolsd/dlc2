@@ -10,3 +10,7 @@
 # Exported plaintext lists.
 /*.txt
 /*.yml
+
+# Local refactor notes.
+/CATEGORY_MIGRATION.md
+/DATA_REFACTOR_PLAN.md

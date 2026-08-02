@@ -8,9 +8,9 @@ autohome.tel
 autoimg.cn
 autoimg.com.cn
 ## 易车‌
-include:bitauto
+include:bitauto @-!cn
 ## 懂车帝
-include:dongchedi
+include:dongchedi @-!cn
 
 # 汽车品牌
 byd.com # 比亚迪

@@ -1,0 +1,15 @@
+include:comodo @-cn
+include:drweb @-cn
+include:eset @-cn
+include:kaspersky @-cn
+include:symantec @-cn
+
+avast.com
+avg.com
+avira.com
+bitdefender.com
+clamwin.com
+f-secure.com
+mcafee.com
+norton.com
+pandasecurity.com

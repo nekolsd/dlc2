@@ -1,0 +1,62 @@
+# Forums & Social network
+include:4chan @-cn
+include:5ch @-cn
+include:6park @-cn
+include:ck101 @-cn
+include:dcard @-cn
+include:dslreports @-cn
+include:dzen @-cn
+include:habr @-cn
+include:hkgolden @-cn
+include:lihkg @-cn
+include:linuxdo @-cn
+include:livejournal @-cn
+include:mobile01 @-cn
+include:nodeseek @-cn
+include:pixnet @-cn
+include:ptt @-cn
+include:quora @-cn
+include:reddit @-cn
+include:rutracker @-cn
+include:soyjakparty @-cn
+include:xda @-cn
+
+full:bbs.boingboing.net
+
+18p2p.com
+8chan.moe
+avsforum.com
+disp.cc
+doom9.org
+eyny.com
+gab.com
+hydrogenaud.io
+mewe.com
+parler.com
+pincong.rocks
+safechat.com
+sis001.com
+v2ex.com
+
+# Migrated from data/category-forums-ir
+# Iranian forums and community websites
+
+# Quera
+quera.ir
+quera.org
+
+# Migrated from data/category-forums-ru
+dtf.ru           # Platform for discussing games, movies, development, technology and everything else in the world
+opennet.dev      # Website about open source, linux, BSD and unix systems
+opennet.ru       # Opennent`s alternative domain
+prodota.ru       # Website about Dota 2
+pikabu.ru        # Popular forum
+tischenko.su     # Opennent`s alternative domain
+vc.ru            # Popular forum
+yapfiles.ru      # Free file storage service
+yaplakal.com     # Entertainment forum
+yap.ru           # Yaplakal`s alternative domain
+
+# Independent non-CN forums
+include:2ch @-cn
+include:4pda @-cn

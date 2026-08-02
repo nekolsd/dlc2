@@ -1,9 +1,9 @@
 # This list contains scholarly domains that have access point in China Mainland.
 
-include:cas
-include:chaoxing
-include:cnki
-include:wanfang
+include:cas @-!cn
+include:chaoxing @-!cn
+include:cnki @-!cn
+include:wanfang @-!cn
 
 51ccd.com # 商务数据库-进出口货物贸易数据分库
 airitilibrary.cn # 华艺学术文献数据库

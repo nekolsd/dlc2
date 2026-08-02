@@ -1,0 +1,35 @@
+# Game platform download endpoints with access points in China mainland
+
+# Epic Games - Tencent Cloud
+full:epicgames-download1-1251447533.file.myqcloud.com @cn
+
+# Battle.net - NetEase
+full:blzdist-d3.necdn.leihuo.netease.com @cn
+full:blzdist-di.necdn.leihuo.netease.com @cn
+full:blzdist-hs.necdn.leihuo.netease.com @cn
+full:blzdist-ow.necdn.leihuo.netease.com @cn
+full:blzdist-phx.necdn.leihuo.netease.com @cn
+full:blzdist-wow.necdn.leihuo.netease.com @cn
+
+# Microsoft Store / Xbox
+full:assets1.xboxlive.cn @cn
+full:assets2.xboxlive.cn @cn
+full:dl.delivery.mp.microsoft.com @cn
+full:tlu.dl.delivery.mp.microsoft.com @cn
+
+# Ubisoft Connect
+full:ubisoftconnect.eo-edgefunctions7.com @cn
+full:uplaypc-s-ubisoft.cdn.ubionline.com.cn @cn
+
+# Steam China and mainland CDNs
+full:alibaba.cdn.steampipe.steamcontent.com @cn
+full:cdn-ali.content.steamchina.com @cn
+full:cdn-qc.content.steamchina.com @cn
+full:cdn-ws.content.steamchina.com @cn
+full:dl.steam.clngaa.com @cn
+full:lv.queniujq.cn @cn
+full:st-bak.viv.wanwang.space @cn
+full:st.dl.bscstorage.net @cn
+full:st.dl.eccdnx.com @cn
+full:trts.baishancdnx.cn @cn
+full:xz.pphimalayanrt.com @cn

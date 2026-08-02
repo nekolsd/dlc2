@@ -1,0 +1,250 @@
+# This list contains services related to entertainment & games & music & podcasts & videos outside China mainland.
+
+include:category-acg-!cn @-cn
+include:category-games-!cn @-cn
+include:category-novel-!cn @-cn
+
+include:7tv @-cn
+include:abema @-cn
+include:amc @-cn
+include:anime @-cn
+include:apple-music @-cn
+include:apple-podcasts @-cn
+include:apple-tvplus @-cn
+include:archiveofourown @-cn
+include:attwatchtv @-cn
+include:bahamut @-cn
+include:bandcamp @-cn
+include:bangumi @-cn
+include:boomerang @-cn
+include:bushiroad @-cn
+include:catchplay @-cn
+include:chesscom @-cn
+include:copymanga @-cn
+include:dailymotion @-cn
+include:dandanplay @-cn
+include:dandanzan @-cn
+include:dazn @-cn
+include:deezer @-cn
+include:deviantart @-cn
+include:discoveryplus @-cn
+include:disney @-cn
+include:dlsite @-cn
+include:ficbook @-cn
+include:formula1 @-cn
+include:gimy @-cn
+include:goodreads @-cn
+include:hamivideo @-cn
+include:hbo @-cn
+include:hulu @-cn
+include:imdb @-cn
+include:itunes @-cn
+include:iyf @-cn
+include:kick @-cn
+include:kingkonglive @-cn
+include:kkbox @-cn
+include:kktv @-cn
+include:lastfm @-cn
+include:litv @-cn
+include:likee @-cn
+include:manhuagui @-cn
+include:metacritic @-cn
+include:mubi @-cn
+include:mudvod @-cn
+include:mytvsuper @-cn
+include:netflix @-cn
+include:niconico @-cn
+include:now @-cn
+include:olevod @-cn
+include:openrec @-cn
+include:pbs @-cn
+include:pixiv @-cn
+include:plutotv @-cn
+include:pocketcasts @-cn
+include:primevideo @-cn
+include:radiko @-cn
+include:roku @-cn
+include:showtimeanytime @-cn
+include:sling @-cn
+include:sonypictures @-cn
+include:soundcloud @-cn
+include:spotify @-cn
+include:subscene @-cn
+include:tidal @-cn
+include:tiktok @-cn
+include:tmdb @-cn
+include:tvdb @-cn
+include:tver @-cn
+include:twitch @-cn
+include:unext @-cn
+include:vimeo @-cn
+include:visualarts @-cn
+include:viu @-cn
+include:volmoe @-cn
+include:wallhaven @-cn
+include:wwe @-cn
+include:youtube @-cn
+include:zeetv @-cn
+
+777tv.net
+blubrry.com
+buzzsprout.com
+castro.fm
+egta.com
+fireside.fm
+internationalsaimoe.com
+joox.com
+kpacg.com
+linetv.tw
+megaphone.fm
+megogo.net
+mikanani.me
+moov.hk
+odysee.com
+omobi.cc
+oranum.com
+overcast.fm
+qobuz.com
+sendvid.com
+syosetu.com
+unsplash.com
+weverse.io
+yande.re
+
+# Apple Podcast
+podcast.apple.com
+
+# Entertainment oriented media
+# This section references the "Source Considerations" page on the Chinese Wikipedia:
+# - https://zh.wikipedia.org/wiki/WikiProject:电子游戏/来源考量
+# - https://zh.wikipedia.org/wiki/WikiProject:ACG/來源考量
+## 4Gamer.net
+4gamer.net
+## 4Gamers
+4gamers.com.tw
+## 秋葉原綜研
+akiba-souken.com
+## Appget
+appget.com
+## AppMedia
+appmedia.jp
+## Automaton
+automaton-media.com
+## 橙心社
+cxacg.com
+## 电faminicogamer
+denfaminicogamer.jp
+## ASCII Media Works
+dengekionline.com
+## E-ROAD
+eroge-road.com
+## esports.gg
+esports.gg
+## ファミ通
+famitsu.com
+## GameApps.HK
+gameapps.hk
+## 遊戲基地
+gamebase.com.tw
+## IID, Inc.
+gamebusiness.jp
+gamespark.jp
+inside-games.jp
+## Game Focus
+gamefocus.co.kr
+## GameMeca
+gamemeca.com
+## Gameover有機網
+gameover.com.hk
+## Gamer
+gamer.ne.jp
+onlinegamer.jp
+## Great Game
+greatgame.asia
+## HobbiGame
+hobbigame.com
+## ゲーム文化保存研究所
+igcc.jp
+## IGN
+ign.com
+ignimg.com
+## Made with Unity
+madewithunity.jp
+## Media Clip
+mediaclip.jp
+## 電脳世界のひみつ基地
+maedahiroyuki.com
+## MANTANWEB
+mantan-web.jp
+## モエデジ
+moedigi.com
+## Moepedia
+moepedia.net
+## マイナビニュース
+mynavi.jp
+## Openbook阅读通
+openbook.org.tw
+## QooApp
+qoo-app.com
+## Real Sound
+realsound.jp
+## れポたま！
+repotama.com
+## Saiga NAK
+saiganak.com
+## SQOOL
+sqool.net
+## The Games Daily
+tgdaily.co.kr
+## Thisisgame
+thisisgame.com
+## 玩具人
+toy-people.com
+## Wanuxi
+wanuxi.com
+## よろず〜
+yorozoonews.jp
+
+# Migrated from data/category-entertainment-ru
+# CDNvideo is a leading CDN provider in Russia and the CIS
+cdnvideo.ru
+cdnvideohub.com
+kinescopecdn.net
+trbcdn.net
+
+# Information about films and series
+kinorium.com
+
+# Streaming services for watching TV series and movies
+include:kinopoisk @-cn
+include:okko @-cn
+include:wink @-cn
+24h.tv
+amediateka.ru
+beeline.tv
+ivi.ru
+ivicdn.tv
+premier.one
+smotreshka.tv
+start.ru
+tvigle.ru
+viju.ru
+
+# Music
+promodj.com # Electronic music and DJ community platform
+
+# Video hosting
+include:rutube @-cn
+
+# Explicit geographic exceptions from paired entity lists
+include:bilibili @!cn
+include:iqiyi @!cn
+include:youku @!cn
+include:yuewen @!cn
+
+# Independent non-CN entertainment services
+include:hdrezka @-cn
+include:illusion @-cn
+include:kinopub @-cn
+include:kodik @-cn
+include:vokino @-cn

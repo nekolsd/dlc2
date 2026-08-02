@@ -1,0 +1,42 @@
+include:9to5 @-cn
+include:thetype @-cn
+include:ycombinator @-cn
+
+androidauthority.com
+androidpolice.com
+appleinsider.com
+digitaltrends.com
+engadget.com
+macrumors.com
+slashdot.org
+technews.tw
+techradar.com
+techspot.com
+theverge.com
+tomsguide.com
+
+# zdnet
+zdnet.com
+zdnet.redvideo.io
+
+# Migrated from data/category-tech-media-ru
+include:ixbt @-cn
+include:overclockers-ru @-cn
+
+3dnews.ru
+cnconf.ru
+cnews.ru
+cnewsforum.ru
+durovscode.com
+ferra.ru
+hacksoft.ru
+hardware.ru
+iguides.ru
+kod.ru
+seclab.lat
+securitylab.ru
+servernews.ru
+
+# Independent non-CN technology media
+include:idg @-cn
+include:techpowerup @-cn

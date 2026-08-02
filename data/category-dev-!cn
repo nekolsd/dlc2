@@ -1,0 +1,184 @@
+include:anaconda @-cn
+include:android @-cn
+include:apple-dev @-cn
+include:archlinux @-cn
+include:bootstrap @-cn
+include:braveux @-cn
+include:canonical @-cn
+include:category-container-!cn @-cn
+include:codeberg @-cn
+include:dart @-cn
+include:debian @-cn
+include:discourse @-cn
+include:docker @-cn
+include:embedly @-cn
+include:facebook-dev @-cn
+include:fastlane @-cn
+include:fedora @-cn
+include:firebase @-cn
+include:flatpak @-cn
+include:flutter @-cn
+include:fontawesome @-cn
+include:framer @-cn
+include:gemfury @-cn
+include:gitbook @-cn
+include:github @-cn
+include:github1s @-cn
+include:gitlab @-cn
+include:golang @-cn
+include:hashicorp @-cn
+include:haskell @-cn
+include:homebrew @-cn
+include:intel-dev @-cn
+include:java @-cn
+include:jetbrains @-cn
+include:jfrog @-cn
+include:kubernetes @-cn
+include:microsoft-dev @-cn
+include:mongodb @-cn
+include:nginx @-cn
+include:openwrt @-cn
+include:perl @-cn
+include:polymer @-cn
+include:python @-cn
+include:qt @-cn
+include:readthedocs @-cn
+include:redis @-cn
+include:ruby @-cn
+include:rust @-cn
+include:redhat @-cn
+include:scala @-cn
+include:sentry @-cn
+include:sourcehut @-cn
+include:stackexchange @-cn
+include:strikingly @-cn
+include:termux @-cn
+include:thelinuxfoundation @-cn
+include:tilda @-cn
+include:unity @-cn
+include:v8 @-cn
+include:wordpress @-cn
+
+adventofcode.com
+almalinux.org
+alpinelinux.org
+apache.org
+artixlinux.org
+atom.io
+badgen.net
+bitvise.com
+bugsnag.com
+busybox.net
+centos.org
+chocolatey.org
+clojure.org
+cnpmjs.org
+cve.org
+cygwin.com
+cython.org
+deno.com
+deno.land
+dev.to
+elementary.io
+elixir-lang.org
+elrepo.org
+erlang.org
+ffmpeg.org
+filezilla-project.org
+freebsd.org
+gentoo.org
+getcomposer.org
+getpaint.net
+getzola.org
+git-scm.com
+gitgud.io
+gnome.org
+gnu.org
+godbolt.org
+greenend.org.uk # PuTTY and some software official websites
+hex.pm
+hexdocs.pm
+imageglass.org
+ius.io
+jenkins.io
+js.org
+jupyter.org
+kali.org
+kde.org
+linuxfromscratch.org
+linuxmint.com
+lua.org
+lxqt-project.org
+macports.org
+manjaro.org
+mariadb.org
+mate-desktop.org
+mingw.org
+mobatek.net
+motocms.com
+mpv.io
+msys2.org
+mysql.com
+neovim.io
+netfilter.org
+newpipe.net
+nftables.org
+nixos.org
+nodesource.com
+notepad-plus-plus.org
+openresty.org
+openssl.org
+opensuse.org
+osdn.net
+packagecloud.io
+packagist.org
+paint.net
+pcre.org
+phantomjs.org
+php.net
+piwheels.org
+plasma-mobile.org
+postgresql.org
+putty.org
+r-project.org
+raspberrypi.org
+raspbian.org
+regex101.com
+remirepo.net
+rockylinux.org
+rpmfusion.org
+scientificlinux.org
+scoop.sh
+shellcheck.net
+shields.io
+sqlite.org
+sublimetext.com
+system76.com
+tampermonkey.net
+termius.com
+topcoder.com
+unpkg.com
+videojs.com
+videolan.org
+vim.org
+wapm.io
+wasmer.io
+webflow.com
+weblate.org
+wireshark.org
+x.org
+xfce.org
+xposed.info
+yarnpkg.com
+ziglang.org
+zsh.org
+
+# WordPress plugins
+crocoblock.com
+elegantthemes.com
+hivepress.io
+motopress.com
+wpmailsmtp.com
+
+# Explicit geographic exceptions from paired entity lists
+include:deepin @!cn

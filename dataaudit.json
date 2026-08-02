@@ -1,0 +1,11 @@
+{
+  "allowed_derived_categories": [
+    "category-ads-all"
+  ],
+  "max_parent_child_intersections": 683,
+  "coverage_excluded_lists": {
+    "google-registry-tld": "TLD utility data; it is covered by tld-!cn rather than a geographic business list.",
+    "private": "Special-use and local namespaces do not have a CN/!CN geographic meaning.",
+    "test": "Compatibility fixture used by V2Ray core tests."
+  }
+}

@@ -1,50 +1,50 @@
-include:blizzard
-include:bluearchive
-include:bohemia
-include:curseforge
-include:cygames
-include:ea
-include:embark
-include:epicgames
-include:escapefromtarkov
-include:faceit
-include:gaijin
-include:gamesplanet
-include:garena
-include:gog
-include:hoyoverse
-include:humblebundle
+include:blizzard @-cn
+include:bluearchive @-cn
+include:bohemia @-cn
+include:curseforge @-cn
+include:cygames @-cn
+include:ea @-cn
+include:embark @-cn
+include:epicgames @-cn
+include:escapefromtarkov @-cn
+include:faceit @-cn
+include:gaijin @-cn
+include:gamesplanet @-cn
+include:garena @-cn
+include:gog @-cn
+include:hoyoverse @-cn
+include:humblebundle @-cn
 # Dead include:illusion
-include:itchio
-include:konami
-include:lowiro
-include:modrinth
-include:nexon
-include:nikke
-include:nintendo
-include:op
-include:osu
-include:pandanet
-include:pinkcore
-include:playstation
-include:projectsekai
-include:pubg
-include:purikonejp
-include:riot
-include:roblox
-include:snk
-include:steam
-include:steaminventoryhelper
-include:steamunlocked
-include:supercell
-include:take-two
-include:ubisoft
-include:vrchat
-include:wargaming
-include:wbgames
-include:xbox
-include:ynoproject
-include:yostar
+include:itchio @-cn
+include:konami @-cn
+include:lowiro @-cn
+include:modrinth @-cn
+include:nexon @-cn
+include:nikke @-cn
+include:nintendo @-cn
+include:op @-cn
+include:osu @-cn
+include:pandanet @-cn
+include:pinkcore @-cn
+include:playstation @-cn
+include:projectsekai @-cn
+include:pubg @-cn
+include:purikonejp @-cn
+include:riot @-cn
+include:roblox @-cn
+include:snk @-cn
+include:steam @-cn
+include:steaminventoryhelper @-cn
+include:steamunlocked @-cn
+include:supercell @-cn
+include:take-two @-cn
+include:ubisoft @-cn
+include:vrchat @-cn
+include:wargaming @-cn
+include:wbgames @-cn
+include:xbox @-cn
+include:ynoproject @-cn
+include:yostar @-cn
 
 chunkbase.com
 dinopoloclub.com
@@ -79,3 +79,7 @@ rayark.net
 speedrun.com
 spigotmc.org
 steamdb.info
+
+# Explicit geographic exceptions from paired entity lists
+include:kurogames @!cn
+include:xd @!cn
